@@ -9,6 +9,7 @@ public class Main {
         AlumnoService service = new AlumnoService(
                 new AlumnoRepository(HibernateUtil.getSessionFactory()));
 
+
         try {
             service.cargarDatosDePrueba();
 
