@@ -5,6 +5,7 @@ import java.util.List;
 
 public class Main {
 
+
     public static void main(String[] args) {
         AlumnoService service = new AlumnoService(
                 new AlumnoRepository(HibernateUtil.getSessionFactory()));
