@@ -13,7 +13,7 @@
         <property name="hibernate.hbm2ddl.auto">update</property>
         <property name="hibernate.show_sql">false</property>
 
-        <mapping class="java.com.ejemplo.agente.Alumno"/>
-        <mapping class="java.com.ejemplo.agente.Nota"/>
+        <mapping class="com.ejemplo.agente.Alumno"/>
+        <mapping class="com.ejemplo.agente.Nota"/>
     </session-factory>
 </hibernate-configuration>
