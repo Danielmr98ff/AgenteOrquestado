@@ -10,6 +10,7 @@ public class ModeloFactory {
         return OllamaChatModel.builder()
                 .baseUrl("http://localhost:11434")
                 .modelName("llama3.2")
+                .temperature(0.0)
                 .build();
     }
 
@@ -18,6 +19,7 @@ public class ModeloFactory {
                 .baseUrl("https://api.groq.com/openai/v1")
                 .apiKey(System.getenv("GROQ_API_KEY"))
                 .modelName("llama-3.3-70b-versatile")
+                .temperature(0.0)
                 .build();
     }
 }
